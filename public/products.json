@@ -1,0 +1,24 @@
+[
+  {
+    "Id": "P001",
+    "ProductName": "Samsung Galaxy S22",
+    "ProductImage": "https://i.postimg.cc/qRWLwGmB/Samsung-Galaxy-S22-Ultra-red.webp",
+    "Description": "6.1-inch Dynamic AMOLED 2X with 120Hz refresh rate display that brings visuals to life with vibrant colors",
+    "Price": 799.99,
+    "Category": "Smartphone",
+    "Ratings": 4.5,
+    "CreationDate": "2024-08-15T10:30:00Z",
+    "BrandName": "Samsung"
+  },
+  {
+    "Id": "P002",
+    "ProductName": "Apple MacBook Pro",
+    "ProductImage": "https://i.postimg.cc/MTVrNTn8/Macbook-Pro-M1-Chip-3-1.png",
+    "Description": "13-inch and 14-inch models, with up to 10-core CPU, 32-core GPU, 64GB RAM, and 8TB SSD",
+    "Price": 1999.99,
+    "Category": "Laptop",
+    "Ratings": 4.8,
+    "CreationDate": "2024-08-14T15:45:00Z",
+    "BrandName": "Apple"
+
+]
