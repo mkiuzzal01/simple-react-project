@@ -44,4 +44,26 @@
     "BrandName": "Dell"
   },
 
+  {
+    "Id": "P005",
+    "ProductName": "Apple iPhone 13 Pro Max",
+    "ProductImage": "https://i.postimg.cc/V624fcbW/x-Xt-I3-YLTa-Xa-EZg-Gwhc7-Ztse-GLd-De0h8-J1-ZOy-Cec-M.jpg",
+    "Description": "iPhone 13 Pro Max with A15 Bionic chip, 6.7-inch Super Retina XDR display, and ProMotion technology.",
+    "Price": 1099.99,
+    "Category": "Smartphone",
+    "Ratings": 4.9,
+    "CreationDate": "2024-08-10T14:40:00Z",
+    "BrandName": "Apple"
+  },
+  {
+    "Id": "P06",
+    "ProductName": "Apple iPad Pro 12.9-inch",
+    "ProductImage": "https://i.postimg.cc/d1bYHnj5/image.jpg",
+    "Description": "11-inch model. Ultra Retina XDR display. From $999 or $83.25/mo. per month for 12 mo. months Footnote",
+    "Price": 1099.99,
+    "Category": "Tablet",
+    "Ratings": 4.9,
+    "CreationDate": "2024-07-25T09:20:00Z",
+    "BrandName": "Apple"
+  }
 ]
