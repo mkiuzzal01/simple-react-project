@@ -9,6 +9,18 @@ const Navbar = () => {
     setToggle(toggle);
   };
 
+  useEffect(() => {
+    //Scrolling Manage
+    const handleScroll = () => {
+      if (window.scrollY) {
+        // console.log("Scroll");
+        setBgNav(true);
+      } else {
+        setBgNav(false);
+      }
+    };
+
+  }, []);
   return <div className="fixed top-0 left-0 right-0 z-20"></div>;
 };
 
