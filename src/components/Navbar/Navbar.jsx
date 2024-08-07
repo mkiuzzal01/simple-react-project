@@ -20,7 +20,20 @@ const Navbar = () => {
       }
     };
 
+    window.addEventListener("scroll", handleScroll);
+
+    //Menu Reset function
+    const handleResetSmallMenu = () => {
+      if (window.innerWidth >= 1024) {
+        // console.log("ok");
+        setToggle(false);
+      }
+    };
+    window.addEventListener("resize", handleResetSmallMenu);
   }, []);
+//   console.log(bgNav);
+
+
   return <div className="fixed top-0 left-0 right-0 z-20"></div>;
 };
 
