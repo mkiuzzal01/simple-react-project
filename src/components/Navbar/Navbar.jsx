@@ -46,7 +46,29 @@ const Navbar = () => {
           </div>
           <h1 className="lg:text-3xl text-xl font-bold">E-Buy</h1>
         </div>
-      </div>
+
+        {/* for large device */}
+        <div className="hidden lg:block">
+          <ul className="flex space-x-4 cursor-pointer">
+            <li className="hover:text-green-500">
+              <a href="#Home">Home</a>
+            </li>
+            <li className="hover:text-green-500">
+              <a href="#About">About</a>
+            </li>
+            <li className="hover:text-green-500">
+              <a href="#Products">Products</a>
+            </li>
+            <li className="hover:text-green-500">
+              <a href="#Contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <button className="px-4 py-2 rounded-full bg-[#ffeead] hover:text-white hover:bg-[#ecd05d]">
+            Login
+          </button>
+        </div>
     </div>
   );
 };
