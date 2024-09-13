@@ -69,6 +69,28 @@ const Navbar = () => {
             Login
           </button>
         </div>
+      </div>
+      {/* for sm device */}
+      <div
+        className={`${
+          toggle ? "duration-300" : "-translate-x-36 duration-300"
+        } bg-[#fff7d1]  w-32 rounded-md ps-3 py-2 ms-2 mt-2 lg:hidden`}
+      >
+        <ul onClick={() => handleToggle(!toggle)} className="cursor-pointer">
+          <li className="hover:text-green-500">
+            <a href="#Home">Home</a>
+          </li>
+          <li className="hover:text-green-500">
+            <a href="#About">About</a>
+          </li>
+          <li className="hover:text-green-500">
+            <a href="#Products">Products</a>
+          </li>
+          <li className="hover:text-green-500">
+            <a href="#Contact">Contact</a>
+          </li>
+        </ul>
+      </div>
     </div>
   );
 };
