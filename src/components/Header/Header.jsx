@@ -21,6 +21,19 @@ const Header = () => {
 
         <ParallaxLayer offset={0} speed={0.5}  className="pt-[19rem] px-5 md:px-24">
           <div className="relative z-10 space-y-7">
+            <div className="space-y-7">
+              <h1 className="text-4xl md:text-5xl font-semibold">
+                Discover the Latest <br /> in Tech Innovations
+              </h1>
+              <p>
+                Shop cutting-edge gadgets, electronics, and accessories at
+                unbeatable prices. <br /> Elevate your tech game with our
+                exclusive collections—where innovation meets affordability
+              </p>
+            </div>
+            <div>
+          </div>
+        </ParallaxLayer>
       </Parallax>
     </div>
   );
