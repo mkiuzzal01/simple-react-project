@@ -32,6 +32,10 @@ const Header = () => {
               </p>
             </div>
             <div>
+              <button className="px-4 py-2 bg-[#ffad60] rounded-full hover:text-white hover:bg-[#dc7516] ">
+                Resister Now
+              </button>
+            </div>
           </div>
         </ParallaxLayer>
       </Parallax>
