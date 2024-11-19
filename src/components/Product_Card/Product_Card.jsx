@@ -8,6 +8,14 @@ const Product_Card = ({ product }) => {
         <img className="w-64" src={product?.ProductImage} alt="" />
       </div>
       <div>
+        <h1 className="text-2xl font-medium">{product?.ProductName}</h1>
+        <p>{product?.Description}</p>
+        <p className="text-orange-500 font-semibold"> $ {product?.Price}</p>
+        <p className="text-yellow-500">
+          Rating <span>{product?.Ratings}</span>
+        </p>
+        <div>
+      </div>
     </div>
   );
 };
