@@ -23,6 +23,18 @@ const Products = () => {
   useEffect(() => {
     getData();
   }, []);
+
+  //   conditional filtering function
+  const filterProducts = () => {
+    let items = products;
+    const Price = parseInt(price);
+
+    if (category !== "") {
+      // filter by category
+      items = items.filter((product) => product.Category === category);
+      setLoading(false);
+    }
+  };
   return <div></div>;
 };
 
