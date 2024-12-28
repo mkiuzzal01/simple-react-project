@@ -34,6 +34,21 @@ const Products = () => {
       items = items.filter((product) => product.Category === category);
       setLoading(false);
     }
+    // filter by price
+    if (price !== "") {
+      if (Price === 500) {
+        items = items.filter(
+          (item) => item?.Price >= 100 && item?.Price <= 500
+        );
+        setLoading(false);
+      }
+
+      if (Price === 1000) {
+        items = items.filter(
+          (item) => item?.Price >= 500 && item?.Price <= 1000
+        );
+    }
+    setFilteredItems(items);
   };
   return <div></div>;
 };
