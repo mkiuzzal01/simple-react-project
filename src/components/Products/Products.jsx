@@ -47,9 +47,28 @@ const Products = () => {
         items = items.filter(
           (item) => item?.Price >= 500 && item?.Price <= 1000
         );
+        setLoading(false);
+      }
+
+      if (Price === 2000) {
+        items = items.filter(
+          (item) => item?.Price >= 1000 && item?.Price <= 2000
+        );
+        setLoading(false);
+      }
+      if (Price > 2000) {
+        items = items.filter((item) => item?.Price > 2000);
+        setLoading(false);
+      }
     }
     setFilteredItems(items);
+    // setLoading(false);
   };
+
+  useEffect(() => {
+    filterProducts();
+  }, [category, price]);
+  if (loading) return <Loader></Loader>;
   return <div></div>;
 };
 
