@@ -86,6 +86,28 @@ const Products = () => {
           </>
         }
       ></Section_Title>
+
+      {/* ============================================= */}
+      {/* this is product filtering section */}
+      <div>
+        <div className="flex flex-col md:flex-row items-center justify-center gap-4 py-5">
+          <div>
+            <select
+              className="w-52 border-2 rounded-md"
+              name="category"
+              defaultValue={category}
+              onChange={(e) => setCategory(e.target.value)}
+            >
+              <option value="" selected>
+                Default
+              </option>
+              {products.map((product, idx) => (
+                <option key={idx} value={product?.Category}>
+                  {product?.Category}
+                </option>
+              ))}
+        </div>
+      </div>
     </div>
   );
 };
