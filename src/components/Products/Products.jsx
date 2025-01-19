@@ -106,6 +106,24 @@ const Products = () => {
                   {product?.Category}
                 </option>
               ))}
+            </select>
+          </div>
+          <div>
+            <select
+              className="w-52 border-2 rounded-md"
+              name="price"
+              defaultValue={price}
+              onChange={(e) => setPrice(e.target.value)}
+            >
+              <option value="" selected>
+                Default
+              </option>
+              <option value="500">100 to 500</option>
+              <option value="1000">500 to 1000</option>
+              <option value="2000">1000 to 2000</option>
+              <option value="3000">2000 +</option>
+            </select>
+          </div>
         </div>
       </div>
     </div>
