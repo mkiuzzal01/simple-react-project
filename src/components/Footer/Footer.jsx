@@ -20,6 +20,8 @@ const Footer = () => {
           </li>
         </ul>
       </div>
+      <hr className="w-[60%] m-auto" />
+      <p className="pt-3">© Copyright 2024. All Rights Reserved E-Buy.</p>
     </div>
   );
 };
