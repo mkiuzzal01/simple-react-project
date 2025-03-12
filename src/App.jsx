@@ -11,6 +11,7 @@ function App() {
      <Header></Header>
      <Products></Products>
     </div>
+     <Footer></Footer>
     </div>
   );
 }
