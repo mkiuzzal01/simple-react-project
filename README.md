@@ -8,3 +8,6 @@ This e-commerce platform helps users find their products by using category and p
   
 * cross-screen responsive (e.g., mobile, tablet, desktop)
 
+## Uses Technology:
+=> HTML5, CSS3, Taildwind, Javascript, React.js, and React Spring (animation library).
+
